@@ -1,5 +1,22 @@
 [
   {
+    "issue": 15,
+    "collectionId": "collection-2026-12-02T05-36-50-032Z-8c9898a8-8044-4ad3-86ca-afd40ebec487",
+    "collectionRange": {
+      "start": "2026-11-16",
+      "end": "2026-12-02"
+    },
+    "date": "2026-12-02",
+    "headline": "AI Pressure Points Reshape Studio Survival Rules",
+    "lead": "This period's signals converge on a single stress fracture: AI is simultaneously disrupting distribution, restructuring engines, fragmenting labor, and sorting studios into those who adapt deliberately versus those swept along.",
+    "stats": {
+      "storiesApproved": 40,
+      "sourcesScanned": 40,
+      "sectionsActive": 8
+    },
+    "file": "issue-015.html"
+  },
+  {
     "issue": 14,
     "collectionId": "collection-2026-11-15T15-32-11-112Z-77501096-07c4-4753-93e7-1d3291604a44",
     "collectionRange": {

@@ -1,5 +1,5 @@
 {
-  "nextIssue": 15,
+  "nextIssue": 16,
   "lastCollected": "2026-12-02T05:36:50.032Z",
   "collectionId": "collection-2026-12-02T05-36-50-032Z-8c9898a8-8044-4ad3-86ca-afd40ebec487",
   "collectionRange": {
@@ -7,7 +7,7 @@
     "end": "2026-12-02"
   },
   "collectedAt": "2026-12-02T05:36:50.032Z",
-  "lastPublished": "2026-11-17T04:19:29.655Z",
+  "lastPublished": "2026-12-02T06:25:32.466Z",
   "storiesReviewed": 144,
   "sourcesMonitored": 29
 }
