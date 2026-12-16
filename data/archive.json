@@ -1,5 +1,22 @@
 [
   {
+    "issue": 16,
+    "collectionId": "collection-2026-12-16T03-37-23-126Z-10935ba8-dd3c-4d2c-bbe2-88f3d50154ed",
+    "collectionRange": {
+      "start": "2026-11-30",
+      "end": "2026-12-16"
+    },
+    "date": "2026-12-16",
+    "headline": "Consolidation Pressures and the AI Reckoning",
+    "lead": "A wave of studio closures, platform crackdowns on AI-generated content, and deepening publisher consolidation is simultaneously threatening mid-tier independents and opening narrow windows for disciplined, craft-focused studios like Twinfang.",
+    "stats": {
+      "storiesApproved": 53,
+      "sourcesScanned": 53,
+      "sectionsActive": 8
+    },
+    "file": "issue-016.html"
+  },
+  {
     "issue": 15,
     "collectionId": "collection-2026-12-02T05-36-50-032Z-8c9898a8-8044-4ad3-86ca-afd40ebec487",
     "collectionRange": {
