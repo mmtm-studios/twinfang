@@ -1,129 +1,98 @@
 [
   {
-    "id": "valve-cancels-upcoming-steam-next-fest-p-mx5ozpig",
+    "id": "report-saudi-private-investment-fund-see-mxpkvz2m",
+    "headline": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+    "date": "2026-12-09",
+    "section": "Studio Moves",
+    "summary": "Potential EA acquisition by Saudi PIF; directly relevant to understanding major industry consolidation and investment patterns affecting studio landscape.",
+    "score": 8,
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "developers-using-godot-engine-can-now-po-mxpkw6h5",
+    "headline": "Developers using Godot Engine can now port to console without going through W4 Games",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+    "date": "2026-12-04",
+    "section": "Studio Moves",
+    "summary": "W4 Games donated console porting technology to Godot Foundation, removing a major barrier for indie developers using open-source engines.",
+    "score": 8,
+    "tags": [
+      "games",
+      "tools",
+      "business"
+    ]
+  },
+  {
+    "id": "google-unveils-new-ai-game-dev-tool-call-mxpkw6h5",
+    "headline": "Google unveils new AI game dev tool called Pillowfort",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+    "date": "2026-12-03",
+    "section": "Studio Moves",
+    "summary": "Google launched Pillowfort, an AI game creation tool enabling rapid 2D/3D prototyping, directly competing with traditional game dev pipelines.",
+    "score": 8,
+    "tags": [
+      "games",
+      "ai",
+      "tools"
+    ]
+  },
+  {
+    "id": "valve-cancels-upcoming-steam-next-fest-p-mxpkw6h5",
     "headline": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
     "source": "Game Developer",
     "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
     "date": "2026-12-01",
     "section": "Studio Moves",
-    "summary": "Valve cancels Steam Next Fest due to AI-generated game flood, directly relevant to AI market saturation concerns and platform strategy for indie studios.",
+    "summary": "Valve cancelled Steam Next Fest due to AI-generated game flooding, forcing platform improvements and signaling critical marketplace governance issues.",
     "score": 8,
     "tags": [
       "games",
       "ai",
-      "business"
-    ]
-  },
-  {
-    "id": "epic-games-no-longer-plans-to-include-bl-mx5ozpig",
-    "headline": "Epic Games no longer plans to include Blueprints or Actor Gameplay Framework in Unreal Engine 6",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning",
-    "date": "2026-11-23",
-    "section": "Studio Moves",
-    "summary": "Epic Games prioritizes AI-driven tools over Blueprints in UE6, directly relevant to art pipeline modernization and AI integration strategy.",
-    "score": 8,
-    "tags": [
       "tools",
-      "ai",
-      "games"
-    ]
-  },
-  {
-    "id": "european-game-worker-unions-publish-mani-mx5ozve8",
-    "headline": "European Game Worker unions publish manifesto warning against unchecked AI usage",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage",
-    "date": "2026-11-17",
-    "section": "Studio Moves",
-    "summary": "European game worker unions publish AI usage manifesto outlining risks and solutions, directly relevant to AI adoption in studios.",
-    "score": 8,
-    "tags": [
-      "ai",
       "business"
     ]
   },
   {
-    "id": "industry-news-forge-films-company-launch-mx5p07li",
-    "headline": "[Industry news] FORGE FILMS COMPANY launches gaming division with first role-playing game and VR experience from Lost in Hel universe",
-    "source": "MCV/Develop",
-    "url": "https://mcvuk.com/business-news/industry-news-forge-films-company-launches-gaming-division-with-first-role-playing-game-and-vr-experience-from-lost-in-hel-universe/",
-    "date": "2026-12-01",
-    "section": "Studio Moves",
-    "summary": "Film studio launches gaming division with TTRPG and VR experience from established IP; direct example of cross-industry studio expansion and TTRPG market activity.",
-    "score": 8,
-    "tags": [
-      "business",
-      "ttrpg",
-      "games"
-    ]
-  },
-  {
-    "id": "tencent-owned-yager-files-for-insolvency-mx5ozpig",
+    "id": "tencent-owned-yager-files-for-insolvency-mxpkwdnc",
     "headline": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
     "source": "Game Developer",
     "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
     "date": "2026-11-30",
     "section": "Studio Moves",
-    "summary": "Tencent-backed Yager files for insolvency after troubled projects, relevant case study on studio viability and investor impact in game development.",
-    "score": 7,
+    "summary": "Major studio insolvency filing despite publisher backing signals project mismanagement risks and financial instability in mid-tier game development—critical cautionary case for studio operations.",
+    "score": 8,
     "tags": [
       "business",
       "games"
     ]
   },
   {
-    "id": "devs-can-now-utilize-the-high-end-ambien-mx5ozpig",
-    "headline": "Devs can now utilize the high-end ambient occlusion technique seen in EVE: Frontier",
+    "id": "tencent-injects-ubisoft-with-a-near-500--mxpkvz2m",
+    "headline": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
     "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
-    "date": "2026-11-23",
+    "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+    "date": "2026-12-10",
     "section": "Studio Moves",
-    "summary": "CORTAO ambient occlusion technique made available for developers, relevant tool advancement applicable to game art production pipelines.",
+    "summary": "Major capital injection into Ubisoft by Tencent; directly relevant to understanding investment trends and regional player influence in game development.",
     "score": 7,
     "tags": [
-      "tools",
-      "art",
-      "games"
-    ]
-  },
-  {
-    "id": "ubisoft-misses-forecast-and-bets-big-on--mx5ozpig",
-    "headline": "Ubisoft misses forecast and bets big on AI development",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/ubisoft-misses-forecast-and-bets-big-on-ai-development",
-    "date": "2026-11-20",
-    "section": "Studio Moves",
-    "summary": "Ubisoft misses forecast but invests heavily in AI development, relevant to competitive landscape and industry shift toward AI-augmented workflows.",
-    "score": 7,
-    "tags": [
-      "business",
-      "ai",
-      "games"
-    ]
-  },
-  {
-    "id": "unity-s-new-fellowship-program-offers-ca-mx5ozve8",
-    "headline": "Unity's new fellowship program offers cash and dedicated support for indie devs",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/unity-to-support-indies-with-cash-and-dedicated-support-through-new-fellowship-program",
-    "date": "2026-11-16",
-    "section": "Studio Moves",
-    "summary": "Unity launches $50K fellowship for indie developers, relevant to funding landscape and engine ecosystem.",
-    "score": 7,
-    "tags": [
-      "tools",
       "business"
     ]
   },
   {
-    "id": "the-deal-to-save-arkane-and-blade-keeps--mx5p01ln",
-    "headline": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
-    "date": "2026-12-01",
+    "id": "blizzard-vet-rob-pardo-s-studio-announce-mxpkw6h4",
+    "headline": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+    "date": "2026-12-08",
     "section": "Studio Moves",
-    "summary": "Arkane and Blade acquisition deal negotiations affecting game studio portfolio; directly relevant to studio business consolidation and market dynamics.",
+    "summary": "Bonfire Studios shut down after 10 years and one failed game launch, illustrating financial risks for independent studios even with veteran leadership.",
     "score": 7,
     "tags": [
       "games",
@@ -131,27 +100,96 @@
     ]
   },
   {
-    "id": "industry-news-indie-marketing-agency-urg-mx5p07li",
-    "headline": "[Industry news] Indie marketing agency urges Valve to consult with smaller indies over Next Fest cancellation",
-    "source": "MCV/Develop",
-    "url": "https://mcvuk.com/business-news/industry-news-indie-marketing-agency-urges-valve-to-consult-with-smaller-indies-over-next-fest-cancellation/",
-    "date": "2026-12-01",
+    "id": "playerunknown-productions-from-pubg-batt-mxpkw6h5",
+    "headline": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "date": "2026-12-04",
     "section": "Studio Moves",
-    "summary": "Valve cancels Steam Next Fest affecting indie developer marketing; directly impacts Southeast Asian studios' marketing strategy and platform opportunities.",
+    "summary": "PlayerUnknown Productions filed for bankruptcy, showing that even hit-game creators struggle with independent studio sustainability.",
     "score": 7,
     "tags": [
-      "business",
-      "tools"
+      "games",
+      "business"
     ]
   },
   {
-    "id": "report-xbox-is-close-to-finalizing-a-sal-mx5ozpig",
+    "id": "final-fantasy-brave-exvius-developer-com-mxpkwdnc",
+    "headline": "Final Fantasy Brave Exvius Developer Comes Crawling Back To Game Development After $85 Million In Crypto Investing Losses",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392",
+    "date": "2026-12-15",
+    "section": "Studio Moves",
+    "summary": "Studio pivot after major financial losses in crypto signals crypto risk in game development and reinforces need for prudent investment strategy—relevant cautionary lesson.",
+    "score": 7,
+    "tags": [
+      "business",
+      "games"
+    ]
+  },
+  {
+    "id": "power-rangers-battle-for-the-grid-develo-mxpkvz2l",
+    "headline": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+    "date": "2026-12-14",
+    "section": "Studio Moves",
+    "summary": "Mid-size studio closure and IP delisting; relevant to understanding market consolidation and publishing risks.",
+    "score": 6,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "camouflaj-rises-from-the-ashes-after-nea-mxpkvz2m",
+    "headline": "Camouflaj rises from the ashes after near-shutdown at Meta",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+    "date": "2026-12-08",
+    "section": "Studio Moves",
+    "summary": "Studio recovery after near-closure at Meta; relevant to understanding independent studio resilience and emerging opportunities post-metaverse pivot.",
+    "score": 6,
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "ubisoft-developers-sneak-anti-ai-message-mxpkw6h4",
+    "headline": "Ubisoft developers sneak anti-AI message into new Rayman title",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+    "date": "2026-12-08",
+    "section": "Studio Moves",
+    "summary": "Ubisoft developers embedded anti-AI protest messages in Rayman Legends, reflecting broader industry sentiment about AI replacing human creators.",
+    "score": 6,
+    "tags": [
+      "games",
+      "ai"
+    ]
+  },
+  {
+    "id": "activision-acquires-methodical-games-to--mxpkw6h5",
+    "headline": "Activision acquires Methodical Games to develop next Halo title",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+    "date": "2026-12-03",
+    "section": "Studio Moves",
+    "summary": "Activision acquired Methodical Games to develop Halo despite recent layoffs, signaling continued major publisher consolidation and IP investment.",
+    "score": 6,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "report-xbox-is-close-to-finalizing-a-sal-mxpkw6h5",
     "headline": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
     "source": "Game Developer",
     "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
     "date": "2026-12-01",
     "section": "Studio Moves",
-    "summary": "Xbox acquires Arkane Lyon to complete Marvel's Blade, exemplifying major studio consolidation trends relevant to understanding competitive studio landscape.",
+    "summary": "Xbox nearing sale of Arkane Lyon to allow Marvel's Blade to release, reflecting publisher consolidation and IP portfolio management.",
     "score": 6,
     "tags": [
       "games",
@@ -159,154 +197,72 @@
     ]
   },
   {
-    "id": "ubisoft-lays-off-166-in-canada-across-mo-mx5ozpig",
-    "headline": "Ubisoft lays off 166 in Canada across Montréal and Quebec City",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/ubiosft-lays-off-166-in-canada",
-    "date": "2026-11-19",
-    "section": "Studio Moves",
-    "summary": "Ubisoft lays off 166 in Canada, relevant indicator of industry downsizing trends and hiring market dynamics affecting studios.",
-    "score": 6,
-    "tags": [
-      "business",
-      "games"
-    ]
-  },
-  {
-    "id": "why-greenlighting-dressmaker-wasn-t-an-e-mx5ozve8",
-    "headline": "Why greenlighting Dressmaker wasn't an easy decision to make",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/marketing/why-greenlighting-dressmaker-wasn-t-an-easy-decision-to-make",
-    "date": "2026-11-19",
-    "section": "Studio Moves",
-    "summary": "Free Lives overcame negative pre-production data to greenlight and ship a successful game, demonstrating value of creative conviction over metrics.",
-    "score": 6,
-    "tags": [
-      "games",
-      "business"
-    ]
-  },
-  {
-    "id": "it-s-common-for-there-to-be-speculation--mx5ozve8",
-    "headline": "'It's common for there to be speculation and headlines:' Unity exec addresses acquisition rumors",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/-it-s-common-for-there-to-be-speculation-and-headlines-unity-exec-addresses-acquisition-rumors",
-    "date": "2026-11-16",
-    "section": "Studio Moves",
-    "summary": "Unity exec addresses M&A speculation following strong earnings, relevant to tracking engine provider stability.",
-    "score": 6,
-    "tags": [
-      "tools",
-      "business"
-    ]
-  },
-  {
-    "id": "dawn-of-war-iv-has-finally-given-me-the--mx5p01ln",
-    "headline": "Dawn Of War IV Has Finally Given Me The Figure Painter Mode I’ve Craved In A Warhammer Game",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/dawn-of-war-iv-has-finally-given-me-the-figure-painter-mode-ive-craved-in-a-warhammer-game-2001002181",
-    "date": "2026-12-01",
-    "section": "Studio Moves",
-    "summary": "Dawn of War IV's figure painter mode enables digital painting within a game; relevant to game art tooling and creative features that inform art pipeline design.",
-    "score": 6,
-    "tags": [
-      "games",
-      "art",
-      "tools"
-    ]
-  },
-  {
-    "id": "guest-post-your-publisher-wants-proof-of-mx5p0exx",
-    "headline": "[Guest post] Your publisher wants proof of insurance. What now?",
-    "source": "MCV/Develop",
-    "url": "https://mcvuk.com/business-news/guest-post-your-publisher-wants-proof-of-insurance-what-now/",
-    "date": "2026-11-25",
-    "section": "Studio Moves",
-    "summary": "Publisher insurance requirements and professional indemnity guidance for game studios; relevant to studio legal/business operations.",
-    "score": 6,
-    "tags": [
-      "business"
-    ]
-  },
-  {
-    "id": "behind-dromed-and-shocked-the-tools-that-mx5ozpig",
+    "id": "behind-dromed-and-shocked-the-tools-that-mxpkwdnc",
     "headline": "Behind DromEd and ShockEd: The tools that made Thief and System Shock",
     "source": "Game Developer",
     "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
     "date": "2026-12-01",
     "section": "Studio Moves",
-    "summary": "Historical deep-dive on Looking Glass Studios' DromEd and ShockEd engines provides context on game development tools but limited current applicability.",
-    "score": 5,
+    "summary": "Historical deep-dive into Looking Glass Studios' custom game engines DromEd and ShockEd, relevant for understanding legacy game art pipeline architecture and tool design philosophy.",
+    "score": 6,
     "tags": [
+      "games",
       "tools",
       "art"
     ]
   },
   {
-    "id": "clair-obscur-expedition-33-s-narrative-l-mx5ozve8",
-    "headline": "Clair Obscur: Expedition 33's narrative lead wants to change game funding",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/design/clair-obscur-expedition-33-s-narrative-lead-wants-to-change-game-funding",
-    "date": "2026-11-18",
+    "id": "xbox-s-experimental-ai-division-unveils--mxpkwijz",
+    "headline": "Xbox’s Experimental AI Division Unveils Its First Big Project…A Faster Xbox PC App",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
+    "date": "2026-12-15",
     "section": "Studio Moves",
-    "summary": "Award-winning narrative lead advocates for rebalancing game industry funding priorities, relevant to studio leadership decision-making.",
-    "score": 5,
+    "summary": "Xbox AI division's new tool shows enterprise AI application in games but limited production pipeline specificity.",
+    "score": 6,
+    "tags": [
+      "ai",
+      "tools",
+      "business"
+    ]
+  },
+  {
+    "id": "industry-news-costar-network-strengthens-mxpkwpyo",
+    "headline": "[Industry news] CoSTAR Network strengthens sustainability support for emerging creative technology businesses",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/industry-news-costar-network-strengthens-sustainability-support-for-emerging-creative-technology-businesses/",
+    "date": "2026-12-10",
+    "section": "Studio Moves",
+    "summary": "UK R&D network expands support for creative technology businesses including games; tangentially relevant for funding and industry development resources.",
+    "score": 6,
     "tags": [
       "games",
       "business"
     ]
   },
   {
-    "id": "take-two-lays-off-firaxis-employees-on-e-mx5ozve8",
-    "headline": "Take-Two lays off Firaxis employees on eve of Grand Theft Auto VI launch",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/take-two-lays-off-firaxis-employees-on-eve-of-grand-theft-auto-vi-launch",
-    "date": "2026-11-17",
+    "id": "q-a-tark-games-i-lker-ergen-and-i-brahim-mxpkwpyo",
+    "headline": "Q&A – TARK Games’ İlker Ergen and İbrahim Yıldırım",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/qa-tark-games-ilker-ergen-and-ibrahim-yildirim/",
+    "date": "2026-12-07",
     "section": "Studio Moves",
-    "summary": "Take-Two lays off Firaxis staff amid GTA VI launch, signals industry consolidation and workforce volatility.",
-    "score": 5,
+    "summary": "Interview with TARK Games founders on indie PC/console publishing; moderately relevant for competitor intelligence and investment market insights.",
+    "score": 6,
     "tags": [
       "games",
-      "business"
-    ]
-  },
-  {
-    "id": "paradox-interactive-names-new-ceo-mx5ozve8",
-    "headline": "Paradox Interactive names new CEO",
-    "source": "Game Developer",
-    "url": "https://www.gamedeveloper.com/business/paradox-interactive-names-a-new-ceo",
-    "date": "2026-11-16",
-    "section": "Studio Moves",
-    "summary": "Paradox Interactive CEO transition signals leadership changes at major publisher/studio.",
-    "score": 5,
-    "tags": [
       "business",
       "people"
     ]
   },
   {
-    "id": "valve-should-be-embarrassed-about-what-s-mx5p01ln",
-    "headline": "Valve Should Be Embarrassed About What’s Happening Right Now",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/valve-should-be-embarrassed-about-whats-happening-right-now-2001002078",
-    "date": "2026-12-01",
+    "id": "opinion-why-it-s-hard-to-estimate-grand--mxpkvz2l",
+    "headline": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+    "date": "2026-12-15",
     "section": "Studio Moves",
-    "summary": "Valve facing challenges with Steam platform quality and game curation as library grows; tangentially relevant to distribution landscape and platform challenges.",
-    "score": 5,
-    "tags": [
-      "games",
-      "business",
-      "tools"
-    ]
-  },
-  {
-    "id": "guest-post-how-we-are-going-global-from--mx5p0exx",
-    "headline": "[Guest post] How We Are Going Global – From Azur Lane to Azur Promilia",
-    "source": "MCV/Develop",
-    "url": "https://mcvuk.com/development-news/guest-post-how-we-are-going-global-from-azur-lane-to-azur-promilia/",
-    "date": "2026-11-27",
-    "section": "Studio Moves",
-    "summary": "Mobile game studio shares global expansion strategy across localized versions; tangentially relevant to international game publishing.",
+    "summary": "Analysis of AAA game development budgeting; relevant for understanding production cost structures in the industry.",
     "score": 5,
     "tags": [
       "games",
@@ -314,14 +270,213 @@
     ]
   },
   {
-    "id": "p-november-epic-learning-content-ai-work-mx5p0exx",
-    "headline": "<p>November Epic learning content: AI workflows, stylized MetaHumans, Mover, and more</p>",
+    "id": "nintendo-appears-to-update-eshop-guideli-mxpkvz2m",
+    "headline": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+    "date": "2026-12-14",
+    "section": "Studio Moves",
+    "summary": "Platform policy update on quality control; tangentially relevant to understanding distribution challenges and QA standards.",
+    "score": 5,
+    "tags": [
+      "games",
+      "tools"
+    ]
+  },
+  {
+    "id": "how-unreal-engine-helped-this-narrative--mxpkw6h5",
+    "headline": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+    "date": "2026-12-08",
+    "section": "Studio Moves",
+    "summary": "Case study on narrative designers building Unreal Engine skills, relevant to game development pipeline education but limited strategic value.",
+    "score": 5,
+    "tags": [
+      "games",
+      "tools"
+    ]
+  },
+  {
+    "id": "activision-qa-testers-win-a-victory-with-mxpkw6h5",
+    "headline": "Activision QA testers win a victory with a ratified union contract",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+    "date": "2026-12-03",
+    "section": "Studio Moves",
+    "summary": "Activision QA testers ratified a union contract improving pay and conditions, relevant to studio labor practices and industry trends.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "xbox-outlines-new-developer-initiatives--mxpkw6h5",
+    "headline": "Xbox outlines new developer initiatives, including an overhauled review process",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+    "date": "2026-12-03",
+    "section": "Studio Moves",
+    "summary": "Xbox revamped developer submission and review processes, potentially impacting how SE Asian studios publish on the platform.",
+    "score": 5,
+    "tags": [
+      "games",
+      "tools",
+      "business"
+    ]
+  },
+  {
+    "id": "undead-labs-links-up-with-star-wars-gala-mxpkw6h5",
+    "headline": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
+    "source": "Game Developer",
+    "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
+    "date": "2026-12-02",
+    "section": "Studio Moves",
+    "summary": "State of Decay 3 moved from Xbox to Secret Mode publishing with Early Access launch, showing shifts in AAA game publishing models.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "time-spent-playing-new-games-on-steam-dr-mxpkwdnc",
+    "headline": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+    "date": "2026-12-16",
+    "section": "Studio Moves",
+    "summary": "Market trend data on player engagement shift toward legacy titles; tangentially relevant for understanding competitive landscape and player retention challenges.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "the-state-of-xbox-and-game-pass-in-2026-mxpkwdnc",
+    "headline": "The State Of Xbox And Game Pass In 2026",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-state-of-xbox-and-game-pass-in-2026-2001009391",
+    "date": "2026-12-15",
+    "section": "Studio Moves",
+    "summary": "Platform strategy analysis of Xbox/Game Pass ecosystem; tangentially relevant for understanding publisher distribution and market positioning.",
+    "score": 5,
+    "tags": [
+      "business",
+      "games"
+    ]
+  },
+  {
+    "id": "roblox-is-forcing-ads-into-mobile-games--mxpkwdnc",
+    "headline": "Roblox Is Forcing Ads Into Mobile Games And Devs Are Furious: ‘I Don’t Want This Crap’",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394",
+    "date": "2026-12-15",
+    "section": "Studio Moves",
+    "summary": "Platform monetization policy shift affecting developer revenue; tangentially relevant for understanding platform economics and creator relations.",
+    "score": 5,
+    "tags": [
+      "business",
+      "games"
+    ]
+  },
+  {
+    "id": "10-things-we-just-learned-about-the-witc-mxpkwijz",
+    "headline": "10 Things We Just Learned About The Witcher 4",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383",
+    "date": "2026-12-15",
+    "section": "Studio Moves",
+    "summary": "Witcher 4 development details offer general game industry context but limited direct relevance to studio operations or art pipeline.",
+    "score": 5,
+    "tags": [
+      "games"
+    ]
+  },
+  {
+    "id": "event-news-silver-lining-interactive-ann-mxpkwpyo",
+    "headline": "[Event news] Silver Lining Interactive Announces Pitches & Pints is Levelling Up with a New Expanded Event for Indie Developers in May 2027",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/event-news-silver-lining-interactive-announces-pitches-pints-is-levelling-up-with-a-new-expanded-event-for-indie-developers-in-may-2027/",
+    "date": "2026-12-10",
+    "section": "Studio Moves",
+    "summary": "Indie developer pitching event expands to larger physical conference; moderately relevant for networking and market awareness but not core operations.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "interview-g5-s-ceo-vlad-suglobov-mxpkwpyo",
+    "headline": "[Interview] G5’s CEO, Vlad Suglobov",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/interview-g5s-ceo-vlad-suglobov/",
+    "date": "2026-12-09",
+    "section": "Studio Moves",
+    "summary": "Interview with G5 Games CEO on casual game publisher's 25-year history; moderately relevant for competitor intelligence and business strategy insights.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business",
+      "people"
+    ]
+  },
+  {
+    "id": "industry-news-global-game-jam-2027-opens-mxpkwpyo",
+    "headline": "[Industry news] Global Game Jam 2027 Opens Jammer Registration and Launches First-Ever Ignition Week",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/industry-news-global-game-jam-2027-opens-jammer-registration-and-launches-first-ever-ignition-week/",
+    "date": "2026-12-07",
+    "section": "Studio Moves",
+    "summary": "Global Game Jam opens registration for 2027 event; moderately relevant for talent recruitment and community engagement but not core business operations.",
+    "score": 5,
+    "tags": [
+      "games",
+      "business"
+    ]
+  },
+  {
+    "id": "industry-news-xsolla-s-new-pay-for-resul-mxpkwpyo",
+    "headline": "[Industry news] Xsolla’s new pay-for-results way to win back lapsed players",
+    "source": "MCV/Develop",
+    "url": "https://mcvuk.com/business-news/industry-news-xsollas-new-pay-for-results-way-to-win-back-lapsed-players/",
+    "date": "2026-12-07",
+    "section": "Studio Moves",
+    "summary": "Xsolla launches player retention reward system; tangentially relevant as games infrastructure but not directly applicable to art/animation studio operations.",
+    "score": 5,
+    "tags": [
+      "games",
+      "tools",
+      "business"
+    ]
+  },
+  {
+    "id": "metahuman-5-9-released-mxpkwpyo",
+    "headline": "MetaHuman 5.9 Released!",
     "source": "Unreal Engine",
-    "url": "https://www.unrealengine.com/learning/november-epic-learning-content-ai-workflows-stylized-metahumans-mover-and-more",
-    "date": "2026-11-30",
+    "url": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+    "date": "2026-12-10",
     "section": "The Art Pipeline",
-    "summary": "Unreal Engine releases tutorials on AI workflows and MetaHuman styling; directly relevant to art pipeline tools and AI in production.",
-    "score": 8,
+    "summary": "Unreal Engine 5.9 released with MetaHuman updates; directly relevant as core game art pipeline tool for character creation and animation.",
+    "score": 9,
+    "tags": [
+      "tools",
+      "art",
+      "games"
+    ]
+  },
+  {
+    "id": "unreal-engine-5-9-released-mxpkwxpj",
+    "headline": "Unreal Engine 5.9 Released",
+    "source": "Unreal Engine",
+    "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+    "date": "2026-12-10",
+    "section": "The Art Pipeline",
+    "summary": "UE 5.9 ships with integrated AI tools (Unreal Canvas, Assistant, MCP) and Python automation that directly impact game art pipeline workflows for studios.",
+    "score": 9,
     "tags": [
       "tools",
       "ai",
@@ -329,54 +484,88 @@
     ]
   },
   {
-    "id": "p-an-update-on-blueprints-and-the-path-t-mx5p0exx",
-    "headline": "<p>An update on Blueprints and the path to UE6</p>",
+    "id": "p-unreal-engine-5-9-is-now-available-p-mxpkwxpj",
+    "headline": "<p>Unreal Engine 5.9 is now available</p>",
     "source": "Unreal Engine",
-    "url": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
-    "date": "2026-11-20",
+    "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+    "date": "2026-12-10",
     "section": "The Art Pipeline",
-    "summary": "UE6 roadmap removes Blueprints for Verse/Scene Graph; directly impacts pipeline decisions for studios targeting next-gen engine.",
+    "summary": "UE 5.9 release highlights AI agents, asset generation, and animation tools critical for game art production pipelines.",
+    "score": 9,
+    "tags": [
+      "tools",
+      "ai",
+      "art",
+      "games"
+    ]
+  },
+  {
+    "id": "p-learn-face-rigging-in-unreal-engine-wi-mxpkwpyo",
+    "headline": "<p>Learn face rigging in Unreal Engine with the Face Rig Workshop</p>",
+    "source": "Unreal Engine",
+    "url": "https://www.unrealengine.com/learning/learn-face-rigging-in-unreal-engine-with-the-face-rig-workshop",
+    "date": "2026-12-15",
+    "section": "The Art Pipeline",
+    "summary": "Unreal Engine releases free Face Rig Workshop training; directly relevant to game art pipeline tools and character rigging workflow.",
+    "score": 8,
+    "tags": [
+      "tools",
+      "art",
+      "games"
+    ]
+  },
+  {
+    "id": "p-uefn-for-unreal-engine-developers-your-mxpkwxpj",
+    "headline": "<p>UEFN for Unreal Engine developers: your UE skills, a whole new audience</p>",
+    "source": "Unreal Engine",
+    "url": "https://www.unrealengine.com/news/uefn-for-unreal-engine-developers-your-ue-skills-a-whole-new-audience",
+    "date": "2026-12-03",
+    "section": "The Art Pipeline",
+    "summary": "UEFN updates lower barriers for indie studios to reach Fortnite's massive player base, relevant for monetization and audience strategy.",
     "score": 7,
     "tags": [
+      "games",
+      "business",
       "tools"
     ]
   },
   {
-    "id": "p-expanding-anyma-s-coachella-performanc-mx5p0exx",
-    "headline": "<p>Expanding Anyma’s Coachella performance into broadcast AR with Unreal Engine</p>",
+    "id": "p-how-we-shipped-unreal-engine-5-9-for-t-mxpkwxpj",
+    "headline": "<p>How we shipped Unreal Engine 5.9 for the web with an agent swarm</p>",
     "source": "Unreal Engine",
-    "url": "https://www.unrealengine.com/spotlights/expanding-anymas-coachella-performance-into-broadcast-ar-with-unreal-engine",
-    "date": "2026-11-17",
+    "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+    "date": "2026-12-09",
     "section": "The Art Pipeline",
-    "summary": "Unreal Engine AR broadcast case study using MetaHuman; relevant to real-time art pipeline and emerging production workflows.",
+    "summary": "Case study on using AI agents (Claude Code) to ship UE 5.9 for web demonstrates practical AI workflow automation for small development teams.",
     "score": 6,
     "tags": [
-      "tools",
-      "art"
-    ]
-  },
-  {
-    "id": "p-over-25-unreal-engine-games-nominated--mx5p0exx",
-    "headline": "<p>Over 25 Unreal Engine games nominated at The Game Awards 2026</p>",
-    "source": "Unreal Engine",
-    "url": "https://www.unrealengine.com/news/over-25-unreal-engine-games-nominated-at-the-game-awards-2026",
-    "date": "2026-11-23",
-    "section": "The Art Pipeline",
-    "summary": "Unreal Engine games nominated at The Game Awards; industry context but not actionable studio intelligence.",
-    "score": 5,
-    "tags": [
+      "ai",
       "tools",
       "games"
     ]
   },
   {
-    "id": "taking-trainium3-to-the-track-generating-mx5p0m3h",
-    "headline": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "source": "Hugging Face",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "date": "2026-11-27",
+    "id": "p-what-s-changing-in-the-unreal-engine-e-mxpkwxpj",
+    "headline": "<p>What’s changing in the Unreal Engine EULA with 5.9</p>",
+    "source": "Unreal Engine",
+    "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9",
+    "date": "2026-12-10",
+    "section": "The Art Pipeline",
+    "summary": "EULA changes for UE 5.9 may affect studio licensing and engine modification rights, worth monitoring for compliance.",
+    "score": 5,
+    "tags": [
+      "business",
+      "tools"
+    ]
+  },
+  {
+    "id": "kling-ai-launches-kling-4-5-preview-gene-mxpkwxpk",
+    "headline": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+    "date": "2026-12-15",
     "section": "AI & The Craft",
-    "summary": "New video generation model LTX-2.5 optimized for performance; relevant to animation pipelines and could impact game asset creation workflows.",
+    "summary": "Kling 4.5's improved video generation with lip-sync and audio could serve as asset creation tool or reference for animation studios.",
     "score": 6,
     "tags": [
       "ai",
@@ -385,27 +574,57 @@
     ]
   },
   {
-    "id": "nvidia-teams-up-with-ai-labs-and-cyberse-mx5p0m3h",
-    "headline": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-    "source": "The Decoder",
-    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-    "date": "2026-12-01",
-    "section": "AI & The Craft",
-    "summary": "Nvidia releases Nemotron 4 models optimized for code and knowledge agents; potentially relevant for studio tool development but not directly targeting game art workflows.",
-    "score": 5,
-    "tags": [
-      "ai",
-      "tools"
-    ]
-  },
-  {
-    "id": "welcome-inkling-2-mini-cutting-edge-perf-mx5p0rga",
-    "headline": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "id": "introducing-diffusers-js-local-image-vid-mxpkwzhc",
+    "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
     "source": "Hugging Face",
-    "url": "https://huggingface.co/blog/inkling2mini",
-    "date": "2026-11-20",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "date": "2026-12-15",
     "section": "AI & The Craft",
-    "summary": "Lightweight model availability could enable studios to run AI art tools on accessible hardware.",
+    "summary": "Diffusers.js enables local browser-based image, video, and music generation without server dependency—relevant for real-time asset creation workflows in game art pipelines.",
+    "score": 6,
+    "tags": [
+      "ai",
+      "tools",
+      "art"
+    ]
+  },
+  {
+    "id": "companies-are-using-more-ai-but-the-lead-mxpkwxpk",
+    "headline": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "date": "2026-12-15",
+    "section": "AI & The Craft",
+    "summary": "Enterprise AI adoption trends show AI agents driving efficiency gains; relevant context for studios considering AI tool integration.",
+    "score": 5,
+    "tags": [
+      "ai",
+      "business"
+    ]
+  },
+  {
+    "id": "what-you-can-build-in-24-hours-with-smal-mxpkwzhc",
+    "headline": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "date": "2026-12-09",
+    "section": "AI & The Craft",
+    "summary": "Small language models deployable on consumer-grade GPUs enable rapid prototyping of AI tools—applicable to indie studio automation and asset generation workflows.",
+    "score": 5,
+    "tags": [
+      "ai",
+      "tools",
+      "business"
+    ]
+  },
+  {
+    "id": "harness-adapters-for-all-now-mxpkx5yt",
+    "headline": "Harness Adapters for All, Now!",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "date": "2026-12-07",
+    "section": "AI & The Craft",
+    "summary": "Hugging Face releases adapter architecture for flexible AI model customization, relevant for studios exploring efficient AI art tool integration.",
     "score": 5,
     "tags": [
       "ai",
@@ -413,160 +632,133 @@
     ]
   },
   {
-    "id": "a-real-gut-punch-devs-react-to-steam-feb-mx5p16iq",
-    "headline": "“A Real Gut Punch”: Devs React To Steam February 2027 Next Fest Cancellation",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/a-real-gut-punch-devs-react-to-steam-february-2027-next-fest-cancellation/",
-    "date": "2026-12-01",
+    "id": "welcome-qwen-4-cutting-edge-intelligence-mxpkx5yt",
+    "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04",
+    "section": "AI & The Craft",
+    "summary": "Qwen 4 on-device LLM offers potential for local AI workflows in game development pipelines without cloud dependency.",
+    "score": 5,
+    "tags": [
+      "ai",
+      "tools"
+    ]
+  },
+  {
+    "id": "an-ai-mod-fixed-oblivion-remastered-s-pc-mxpkxbh6",
+    "headline": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
+    "date": "2026-12-15",
     "section": "On the Shelf",
-    "summary": "Steam cancels Next Fest due to AI-generated content overload and curation challenges; directly impacts indie game distribution strategy and AI's market disruption.",
-    "score": 8,
+    "summary": "AI-generated performance patch for Oblivion Remastered demonstrates fan-made solutions outpacing official developer updates.",
+    "score": 7,
+    "tags": [
+      "ai",
+      "games",
+      "tools"
+    ]
+  },
+  {
+    "id": "new-york-game-awards-2027-nominees-revea-mxpkx5yt",
+    "headline": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
+    "source": "IGN",
+    "url": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
+    "date": "2026-12-16",
+    "section": "On the Shelf",
+    "summary": "Major game awards expansion signals growing market recognition and competitive landscape worth monitoring for industry trends.",
+    "score": 6,
     "tags": [
       "games",
-      "ai",
       "business"
     ]
   },
   {
-    "id": "looking-for-game-is-picking-up-what-stea-mx5p0y99",
-    "headline": "Looking For Game Is Picking Up What Steam Next Fest Dropped",
+    "id": "xbox-will-begin-spin-off-process-in-2027-mxpkxbh6",
+    "headline": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
     "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped/",
-    "date": "2026-12-01",
+    "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+    "date": "2026-12-15",
     "section": "On the Shelf",
-    "summary": "Steam Next Fest cancellation prompts indie game showcase alternatives like Looking For Game newsletter; directly impacts indie developer marketing opportunities.",
-    "score": 7,
+    "summary": "Analyst predicts Microsoft will restructure Xbox as publisher-focused business by 2027, signaling major industry consolidation shift.",
+    "score": 6,
     "tags": [
-      "games",
       "business",
-      "tools"
+      "games"
     ]
   },
   {
-    "id": "xbox-close-to-selling-off-arkane-lyon-an-mx5p16iq",
-    "headline": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
+    "id": "the-witcher-4-ciri-and-zayin-actors-talk-mxpkxbh6",
+    "headline": "The Witcher 4 Ciri and Zayin Actors Talk Living Up To Expectations",
     "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/",
-    "date": "2026-12-01",
+    "url": "https://www.gamespot.com/videos/the-witcher-4-ciri-and-zayin-actors-talk-living-up-to-expectations/",
+    "date": "2026-12-16",
     "section": "On the Shelf",
-    "summary": "Xbox divesting Arkane Lyon studio; major industry acquisition/divestiture signal relevant to understanding M&A trends and studio valuations.",
-    "score": 7,
+    "summary": "Voice actors discuss roles in The Witcher 4, highlighting game casting and production approaches.",
+    "score": 5,
     "tags": [
       "games",
-      "business"
-    ]
-  },
-  {
-    "id": "four-worlds-one-canvas-petit-planet-cart-mx5p0rga",
-    "headline": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "Art direction showcase across indie games demonstrates visual storytelling approaches applicable to studio reference.",
-    "score": 6,
-    "tags": [
-      "games",
+      "people",
       "art"
     ]
   },
   {
-    "id": "there-might-be-hope-for-arkane-s-blade-a-mx5p0y99",
-    "headline": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "Xbox nears deal to keep Arkane's Blade project alive after studio reset; signals major AAA game development uncertainties and acquisition strategy trends.",
-    "score": 6,
-    "tags": [
-      "games",
-      "business"
-    ]
-  },
-  {
-    "id": "popular-ai-powered-wow-forever-add-on-is-mx5p16iq",
-    "headline": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "WoW add-on using AI voiceover faces legal challenges; illustrates AI tool risks and legal implications for game mod/asset creation.",
-    "score": 6,
-    "tags": [
-      "games",
-      "ai",
-      "tools"
-    ]
-  },
-  {
-    "id": "gta-6-is-so-realistic-that-it-s-leaving--mx5p0rga",
-    "headline": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "AAA art fidelity benchmark highlights technical realism standards relevant to competitive game art analysis.",
-    "score": 5,
-    "tags": [
-      "games",
-      "art"
-    ]
-  },
-  {
-    "id": "rappers-who-play-gta-6-s-real-dimez-thro-mx5p0y99",
-    "headline": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
-    "source": "IGN",
-    "url": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "GTA 6 voice actors and rappers host character-themed event, showing game IP activation and entertainment crossover strategy.",
-    "score": 5,
-    "tags": [
-      "games",
-      "business"
-    ]
-  },
-  {
-    "id": "gta-6-could-get-bigger-much-faster-than--mx5p16iq",
-    "headline": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
-    "date": "2026-12-01",
-    "section": "On the Shelf",
-    "summary": "Rockstar discusses GTA 6's massive world scale and faster-than-expected content expansion strategy; relevant to understanding AAA production scope and post-launch planning.",
-    "score": 5,
-    "tags": [
-      "games",
-      "business"
-    ]
-  },
-  {
-    "id": "warhammer-s-very-first-battlefield-1983--mx5p16iq",
-    "headline": "Warhammer’s Very First Battlefield: 1983’s Ziggurat of Doom",
-    "source": "Bell of Lost Souls",
-    "url": "https://www.belloflostsouls.net/2026/12/warhammers-1st-battlefield-ziggurat-of-doom.html",
-    "date": "2026-12-02",
+    "id": "designing-on-the-broadside-of-life-mxpkxmt1",
+    "headline": "Designing on the Broadside of Life",
+    "source": "Kobold Press",
+    "url": "https://koboldpress.com/designing-on-the-broadside-of-life/",
+    "date": "2026-12-08",
     "section": "TTRPG Industry",
-    "summary": "Historical deep-dive into 1983 Warhammer's first battle scenario; relevant to TTRPG market history and production precedent.",
+    "summary": "Design diary documenting creative process behind Kobold Press's Pirates & Plunder campaign product, offering insight into TTRPG content development methodology.",
     "score": 6,
+    "tags": [
+      "ttrpg",
+      "art",
+      "business"
+    ]
+  },
+  {
+    "id": "warhammer-40k-origins-of-the-emperor-s-c-mxpkxiq2",
+    "headline": "Warhammer 40K: Origins Of the Emperor’s Children",
+    "source": "Bell of Lost Souls",
+    "url": "https://www.belloflostsouls.net/2026/12/40k-loremaster-origins-of-the-emperors-children.html",
+    "date": "2026-12-16",
+    "section": "TTRPG Industry",
+    "summary": "Warhammer 40K lore article on Emperor's Children legion; tangentially relevant to TTRPG art market awareness.",
+    "score": 5,
     "tags": [
       "ttrpg",
       "art"
     ]
   },
   {
-    "id": "warhammer-40-000-dawn-of-war-iv-brings-b-mx5p1bhr",
-    "headline": "Warhammer 40,000: Dawn Of War IV Brings Back Classic RTS Action – Review",
+    "id": "a-very-reaper-christmas-celebrate-with-h-mxpkxiq2",
+    "headline": "A Very Reaper Christmas – Celebrate With Holiday Miniatures & Bundles",
     "source": "Bell of Lost Souls",
-    "url": "https://www.belloflostsouls.net/2026/11/warhammer-40000-dawn-of-war-iv-brings-back-classic-rts-action-review.html",
-    "date": "2026-11-30",
+    "url": "https://www.belloflostsouls.net/2026/12/a-very-reaper-christmas-celebrate-with-holiday-miniatures-bundles.html",
+    "date": "2026-12-15",
     "section": "TTRPG Industry",
-    "summary": "Review of Dawn of War IV RTS game—game production reference with tangential relevance to game development pipeline but no studio-specific insights.",
+    "summary": "Reaper Miniatures holiday collection; relevant to TTRPG art industry trends and competitor miniature market.",
     "score": 5,
     "tags": [
-      "games",
-      "art"
+      "ttrpg",
+      "art",
+      "business"
+    ]
+  },
+  {
+    "id": "state-of-play-accidental-genius-of-the-p-mxpkxmt1",
+    "headline": "State of Play: Accidental Genius of the Phone Book",
+    "source": "Kobold Press",
+    "url": "https://koboldpress.com/state-of-play-accidental-genius-of-the-phone-book/",
+    "date": "2026-12-14",
+    "section": "TTRPG Industry",
+    "summary": "Kobold Press founder reflects on how the company accidentally built a successful TTRPG product portfolio beyond initial crowdfunding plans.",
+    "score": 5,
+    "tags": [
+      "ttrpg",
+      "business"
     ]
   }
 ]
